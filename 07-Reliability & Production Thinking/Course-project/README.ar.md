@@ -272,9 +272,9 @@ AI Agent
 
 ### Workflow
 
-[Workflow](./Screenshots/workflow1.png)
+[Workflow 1](./Screenshots/workflow1.png)
 
-[Workflow](./Screenshots/workflow.png)
+[Workflow 2](./Screenshots/workflow.png)
 
 
 
