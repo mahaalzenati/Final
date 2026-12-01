@@ -272,16 +272,12 @@ AI Agent
 
 ### Workflow
 
-[Workflow](./Screenshots/workflow.png)
-
 [Workflow](./Screenshots/workflow1.png)
 
+[Workflow](./Screenshots/workflow.png)
 
----
 
-## 🔗 Project Links
 
-**Workflow:** [https://zapier.com/editor/383094876/draft/383094876/fields]
 
 ---
 
