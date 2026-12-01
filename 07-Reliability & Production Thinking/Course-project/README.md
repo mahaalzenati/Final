@@ -68,6 +68,7 @@ Supabase Vector Store
 Knowledge Base
 ```
 
+
 **Workflow 2: RAG AI Agent**
 
 ```text
@@ -134,6 +135,7 @@ This workflow processes PDF files added to a specific Google Drive folder and co
 8. **Supabase Vector Store**
    - Stores the text, Embeddings, and Metadata.
    - Prepares the data for semantic search operations.
+---
 
 ### Workflow 2: RAG AI Agent
 
@@ -270,19 +272,19 @@ A set of scenarios was defined to validate the system's behavior:
 
 ### Final Result
 
-![Test 1](./Screenshots/Test1.png)
+[Test 1](./Screenshots/Test1.png)
 
-![Test 2](./Screenshots/Test2.png)
+[Test 2](./Screenshots/Test2.png)
 
-![Test 3](./Screenshots/Test3.png)
+[Test 3](./Screenshots/Test3.png)
 
-![Test 4](./Screenshots/Test4.png)
+[Test 4](./Screenshots/Test4.png)
 
 ### Workflow
 
-![Workflow 1](./Screenshots/workflow1.png)
+[Workflow 1](./Screenshots/workflow1.png)
 
-![Workflow 2](./Screenshots/workflow.png)
+[Workflow 2](./Screenshots/workflow.png)
 
 ---
 
