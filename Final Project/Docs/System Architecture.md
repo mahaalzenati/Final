@@ -4,4 +4,4 @@ StockPilot is built around a centralized database and automated workflows orches
 
 
 
-![StockPilot System Architecture](<Final Project/Screenshots/System Architecture.png>)
+[StockPilot System Architecture][./Screenshots/System Architecture.png]
